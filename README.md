@@ -1,5 +1,5 @@
 # Qualcomm aboot A/B Slot Error and Fastboot Fallback
-`古いQualcomm端末でしか調べてないので端末によって処理は異なると思います。`
+`古いQualcomm端末でしか調べてないので端末によって処理やGPT内容は異なります。`
 
 ## 1. 処理全体の流れ
 
